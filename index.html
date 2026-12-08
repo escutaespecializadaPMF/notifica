@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex, nofollow">
+    <title>Escuta Especializada – Rede de Proteção de Florianópolis</title>
+    <style>
+        /*
+          Página-moldura para o GitHub Pages: exibe o Web App (Apps Script) em tela
+          cheia e desloca o iframe para cima, escondendo a barra de aviso do Google.
+        */
+
+        :root {
+            /* Altura da barra de aviso do Google. Ajuste só este valor se precisar. */
+            --barra-google: 16px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html, body {
+            width: 100%;
+            height: 100%;
+            overflow: hidden;
+        }
+
+        #wrapper {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100vh;
+            height: 100dvh;
+            overflow: hidden;
+        }
+
+        #app-frame {
+            position: absolute;
+            top: calc(var(--barra-google) * -1);
+            left: 0;
+            width: 100%;
+            height: calc(100% + var(--barra-google));
+            border: none;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div id="wrapper">
+        <!-- Troque o endereço abaixo pela URL do Web App (a que termina em /exec) -->
+        <iframe
+            id="app-frame"
+            src="https://script.google.com/macros/s/COLE_AQUI_O_ID_DA_IMPLANTACAO/exec"
+            title="Escuta Especializada – Rede de Proteção de Florianópolis"
+            allow="fullscreen; clipboard-write"
+            allowfullscreen>
+        </iframe>
+    </div>
+</body>
+</html>
